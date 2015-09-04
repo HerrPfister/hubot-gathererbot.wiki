@@ -6,3 +6,4 @@
 * Random Clash mechanic in chat (grab two cards randomly, assign each to a member in the chat, higher mana cost wins)
 * Support for spoiled/not yet released cards? (Likely requires scraping)
 * Price support?
+* Error message should be in the format of a magic card.
