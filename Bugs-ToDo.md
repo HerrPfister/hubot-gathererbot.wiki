@@ -1,0 +1,1 @@
+* In case of multiverse_id === '0', it shouldn't need to cycle through every edition, but a break statement is causing incorrect behavior
