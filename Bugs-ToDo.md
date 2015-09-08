@@ -1,2 +1,0 @@
-* In case of multiverse_id === '0', it shouldn't need to cycle through every edition, but using a break statement is causing incorrect behavior
-* Possibility of a card not having a multiverse_id not accounted for. If after loop, multiverse_id is still 0, don't try to show card image. Maybe just check filename in cardimageurl
